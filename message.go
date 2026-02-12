@@ -2,11 +2,11 @@ package message
 
 import "fmt"
 
-func main() {
+func Mhina() {
 	var msg string
 
 	fmt.Print("Andika message yako: ")
-	fmt.Scanln(&msg) // kusoma input kutoka terminal
+	fmt.Scanln(&msg)
 
 	fmt.Println("Ujumbe wako ni:", msg)
 }
